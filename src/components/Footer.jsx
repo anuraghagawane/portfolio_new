@@ -1,47 +1,31 @@
-import { Github, Linkedin, Mail, ExternalLink } from 'lucide-react';
-import { motion } from 'framer-motion';
+import { ArrowRight } from 'lucide-react';
 import { personalInfo } from '../data/constants';
+import Reveal from './Reveal';
+import SocialLinks from './SocialLinks';
 
-const Footer = () => {
-    const currentYear = new Date().getFullYear();
-
-    return (
-        <footer style={{
-            borderTop: '1px solid var(--color-border)',
-            padding: '4rem 0 2rem 0',
-            marginTop: '4rem'
-        }}>
-            <div className="container">
-                <div className="flex flex-col items-center justify-center gap-6">
-                    <motion.div
-                        className="flex gap-6"
-                        initial={{ opacity: 0, y: 20 }}
-                        whileInView={{ opacity: 1, y: 0 }}
-                        viewport={{ once: true }}
-                        transition={{ duration: 0.5 }}
-                    >
-                        <a href={`mailto:${personalInfo.email}`} target="_blank" rel="noreferrer" className="flex items-center gap-2" style={{ color: 'var(--color-text-secondary)' }}>
-                            <Mail className="icon" />
-                        </a>
-                        <a href={personalInfo.socials.linkedin} target="_blank" rel="noreferrer" className="flex items-center gap-2" style={{ color: 'var(--color-text-secondary)' }}>
-                            <Linkedin className="icon" />
-                        </a>
-                        <a href={personalInfo.socials.github} target="_blank" rel="noreferrer" className="flex items-center gap-2" style={{ color: 'var(--color-text-secondary)' }}>
-                            <Github className="icon" />
-                        </a>
-                        <a href={personalInfo.socials.leetcode} target="_blank" rel="noreferrer" className="flex items-center gap-2" title="LeetCode" style={{ color: 'var(--color-text-secondary)' }}>
-                            <ExternalLink className="icon" />
-                        </a>
-                    </motion.div>
-
-                    <div style={{ textAlign: 'center', color: 'var(--color-text-tertiary)', fontSize: '0.875rem' }}>
-                        <p>© {currentYear} {personalInfo.name}. All rights reserved.</p>
-                        <p style={{ marginTop: '0.5rem' }}>Built with React, Vite & Framer Motion</p>
-                    </div>
+const Footer = () => (
+    <footer id="contact" className="section">
+        <div className="container">
+            <Reveal className="contact">
+                <p className="section-label"><span className="dim">05</span>{'// '}contact</p>
+                <h2 className="contact-title">Let's build something reliable.</h2>
+                <p className="contact-text">
+                    I'm open to backend, platform and distributed-systems roles. The fastest way to reach me is email.
+                </p>
+                <div className="hero-actions">
+                    <a href={`mailto:${personalInfo.email}`} className="btn btn-primary">
+                        {personalInfo.email} <ArrowRight size={16} aria-hidden="true" />
+                    </a>
                 </div>
+                <SocialLinks />
+            </Reveal>
+
+            <div className="footer-bottom">
+                <span>© {new Date().getFullYear()} {personalInfo.name}</span>
+                <span>built with react + vite</span>
             </div>
-        </footer>
-    );
-};
+        </div>
+    </footer>
+);
 
 export default Footer;

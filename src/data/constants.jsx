@@ -1,5 +1,3 @@
-import { Activity, Bot, HardDrive, Terminal } from 'lucide-react';
-
 export const personalInfo = {
     name: "Anurag Hagawane",
     role: "Software Engineer",
@@ -12,6 +10,13 @@ export const personalInfo = {
     },
     bio: "I build production backend systems: event-driven pipelines, real-time data processing and the databases behind them. I work mostly with Node.js, Go, Kafka, PostgreSQL, Redis and Elasticsearch, and I care about reliability, observability and performance."
 };
+
+export const highlights = [
+    { value: "~80%", label: "less database load from report precomputation" },
+    { value: "3.5×", label: "faster dashboards: 30–40s down to 9–11s" },
+    { value: "1.5k/s", label: "log ingestion throughput on Luma (k6)" },
+    { value: "650+", label: "algorithm problems solved on LeetCode & GFG" }
+];
 
 export const education = {
     degree: "Bachelor of Technology in Computer Science",
@@ -56,6 +61,7 @@ export const experience = [
 export const projects = [
     {
         title: "Luma",
+        featured: true,
         github: "https://github.com/anuraghagawane/luma",
         description: "A distributed log management and observability platform: multi-tenant log ingestion, search and real-time monitoring, built in Go.",
         tech: ["Go", "Kafka", "Elasticsearch", "PostgreSQL", "Redis", "Docker"],
@@ -64,23 +70,18 @@ export const projects = [
             "Asynchronous Kafka worker pipeline with manual offset commits, retries with exponential backoff, dead-letter queues and a transactional outbox.",
             "Elasticsearch indexing with time-based retention and PIT + search_after pagination for deep queries.",
             "Load-tested with k6 at ~1,500 logs/sec ingestion, with Kafka consumer-lag monitoring."
-        ],
-        icon: <Activity size={24} />,
-        color: "#10b981",
-        glow: "rgba(16, 185, 129, 0.15)"
+        ]
     },
     {
         title: "Remit",
+        private: true,
         description: "An AI knowledge platform: save documents, YouTube videos and web pages, then search and chat over them with semantic retrieval.",
         tech: ["Python", "FastAPI", "PostgreSQL", "Qdrant", "React"],
         points: [
             "Built ingestion workflows for documents, YouTube videos and web pages, transforming content for semantic search.",
             "Implemented retrieval-augmented generation (RAG) with Qdrant vector search.",
             "Added source-scoped conversational search for context-aware answers over user-provided knowledge."
-        ],
-        icon: <Bot size={24} />,
-        color: "#3b82f6",
-        glow: "rgba(59, 130, 246, 0.15)"
+        ]
     },
     {
         title: "WeChat",
@@ -90,10 +91,7 @@ export const projects = [
         points: [
             "Developed dynamic real-time messaging capabilities.",
             "Implemented secure authentication and dynamic state updates."
-        ],
-        icon: <Terminal size={24} />,
-        color: "#ec4899",
-        glow: "rgba(236, 72, 153, 0.15)"
+        ]
     },
     {
         title: "ID3",
@@ -103,10 +101,7 @@ export const projects = [
         points: [
             "Empowers users to manage files without entrusting third-party providers.",
             "Implemented robust smart contracts for secure file access management."
-        ],
-        icon: <HardDrive size={24} />,
-        color: "#8b5cf6",
-        glow: "rgba(139, 92, 246, 0.15)"
+        ]
     }
 ];
 
