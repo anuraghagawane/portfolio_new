@@ -60,7 +60,21 @@ const Projects = () => {
                                 {project.icon}
                             </div>
 
-                            <h3 style={{ fontSize: '1.5rem', marginBottom: '0.5rem' }}>{project.title}</h3>
+                            <div className="flex justify-between items-center" style={{ gap: '1rem', marginBottom: '0.5rem' }}>
+                                <h3 style={{ fontSize: '1.5rem', margin: 0 }}>{project.title}</h3>
+                                {project.github && (
+                                    <a
+                                        href={project.github}
+                                        target="_blank"
+                                        rel="noreferrer"
+                                        aria-label={`${project.title} on GitHub`}
+                                        title="View source on GitHub"
+                                        style={{ color: 'var(--color-text-secondary)', display: 'flex', position: 'relative', zIndex: 1 }}
+                                    >
+                                        <Github size={20} />
+                                    </a>
+                                )}
+                            </div>
                             <p style={{ color: 'var(--color-text-secondary)', marginBottom: '1.5rem', flexGrow: 1, fontSize: '0.95rem' }}>
                                 {project.description}
                             </p>

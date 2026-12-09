@@ -94,7 +94,7 @@ const Hero = () => {
                                     AH
                                 </div>
                                 <div className="badge" style={{ background: 'rgba(59, 130, 246, 0.1)', color: 'var(--color-accent-primary)', borderColor: 'rgba(59, 130, 246, 0.2)' }}>
-                                    Competitive Programmer
+                                    {personalInfo.tagline}
                                 </div>
                             </div>
                         </div>

@@ -19,7 +19,7 @@ const About = () => {
                     <div className="badge" style={{ marginBottom: '1rem' }}>About Me</div>
                     <h2>Education & Achievements</h2>
                     <p style={{ maxWidth: '600px', margin: '0 auto 4rem auto' }}>
-                        A passionate builder with a strong foundation in computer science and competitive programming.
+                        A strong foundation in computer science, algorithms and competitive programming.
                     </p>
                 </motion.div>
 
@@ -41,8 +41,8 @@ const About = () => {
                             <h3 style={{ margin: 0 }}>Education</h3>
                         </div>
 
-                        <div className="relative z-10 border-l" style={{ borderLeft: '2px solid var(--color-border)', marginLeft: '1.5rem', paddingLeft: '2rem', paddingBottom: '1rem' }}>
-                            <div style={{ position: 'absolute', width: '14px', height: '14px', borderRadius: '50%', background: 'var(--color-accent-primary)', left: '-8px', top: '0', boxShadow: '0 0 10px var(--color-accent-primary)' }}></div>
+                        <div className="relative z-10 border-l" style={{ position: 'relative', borderLeft: '2px solid var(--color-border)', marginLeft: '1.5rem', paddingLeft: '2rem', paddingBottom: '1rem' }}>
+                            <div style={{ position: 'absolute', width: '14px', height: '14px', borderRadius: '50%', background: 'var(--color-accent-primary)', left: '-8px', top: '0.35rem', boxShadow: '0 0 10px var(--color-accent-primary)' }}></div>
                             <h4 style={{ fontSize: '1.2rem', marginBottom: '0.25rem' }}>{education.institution}</h4>
                             <p style={{ color: 'var(--color-accent-primary)', fontWeight: 500, fontSize: '0.9rem', marginBottom: '0.5rem' }}>{education.location} | {education.duration}</p>
                             <p style={{ color: 'var(--color-text-primary)', marginBottom: '0.5rem' }}>{education.degree}</p>
